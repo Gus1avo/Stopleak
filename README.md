@@ -46,14 +46,14 @@ O protótipo físico é composto pelos seguintes módulos:
 ## 🎬 Demonstração
 
 ### Screenshots e Protótipo
-tela principal do dashboard onde fica as funções principais do funcionamento do sistema:
+Tela principal do dashboard onde fica as funções principais do funcionamento do sistema:
 
 <div align="center">
   <img src="docs/demo.gif" width="70%">
 </div>
-imagem do ultimo prototipo testado em banca:
+Imagem do ultimo prototipo testado em banca:
 <div align="center">
-  <img src="docs/screenshots/prototipo.png" alt="Protótipo Hardware ESP32" width="70%">
+  <img src="docs/screenshots/testeimg.jpeg" alt="Protótipo Hardware ESP32" width="70%">
 </div>
 
 ## 🛠️ Tecnologias Utilizadas
